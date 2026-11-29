@@ -1,5 +1,4 @@
-# polydiamond
-Dataset of structural configurations for simulations of polycrystalline diamond
+# Dataset of structural configurations for simulations of polycrystalline diamond
 
 The reported dataset is used to calculate the mechanical properties of diamond polycrystals of different grain sizes [[1]](https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/adts.202301171). 
 The dataset includes the results of the AIMD of diamond polycrystals and actively selected and extracted local atomic configurations from polycrystals.
@@ -16,7 +15,7 @@ Then, during the MD simulation, an additional local atomic configuration at the 
 This configurations is used to calculate DFT energies, forces and stresses and was added to the initial training set.
 This active learning bootstrapping method allows the construction of the training set for the polycrystalline diamond.
 
-References
+## References
 [1] F. N. Jalolov, E. V. Podryabinkin, A. R. Oganov, A. V. Shapeev, and A. G. Kvashnin, Mechanical Properties of Single and Polycrystalline Solids from Machine Learning, Adv. Theory Simul. ​7​, 2301171 (2024).
 [2] H. J. Monkhorst and J. D. Pack, Special Points for Brillouin-Zone Integrations, Phys. Rev. B. ​13​, 5188 (1976).
 [3] G. Kresse and J. Furthmüller, Efficient iterative schemes for ab initio total-energy calculations using a plane-wave basis set, Phys. Rev. B ​54​, 11169 (1996).
